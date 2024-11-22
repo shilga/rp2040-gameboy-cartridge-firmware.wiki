@@ -1,4 +1,4 @@
-It got known that the cartridge has issues in double speed mode of the Game Boy Color (GBC). This effects a considerable amount of Color ROMs. A typical example is LSDJ which uses this mode on GBC to have more features. The ROM just crashes upon loading.
+It got known that the cartridge has issues in double speed mode of the Game Boy Color (GBC). This effects a considerable amount of Color ROMs. A typical example is LSDJ which uses this mode on GBC to have more features. The ROM just crashes upon loading. The good thing is that this does not effect the most popular ROMs (the Po..mon games) as they do not use this mode.
 
 After some initial investigation it's not sure if that ever can be fixed. It's unsure if this is because of a glitch in the CPU itself, or that it just samples the ROM data differently. Therefor it's a good idea to check your GBC revision before considering using the Croco Cartridge.
 
