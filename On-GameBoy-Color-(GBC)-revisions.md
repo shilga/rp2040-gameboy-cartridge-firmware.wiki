@@ -8,10 +8,10 @@ On can see the the the mainboard revision under the GND pin of the batteries. Us
 Compatibility table:
 | Mainboard Rev  | CPU Rev | DS mode compatible |
 | -------------  | ------- | ------------------ |
-| 01 or none     | A       | no                 |
+| 01 or none     | A       | no (not tested)    |
 | 02             | B       | no                 |
 | 03             | C       | no                 |
-| 04             | C or D  | only with CPU D    |
+| 04             | C or D  | probably (only with CPU D ) |
 | 05             | D       | yes                |
 | 06             | E       | yes                |
 
