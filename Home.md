@@ -1,0 +1,1 @@
+Welcome to the rp2040-gameboy-cartridge-firmware wiki!
